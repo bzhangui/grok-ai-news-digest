@@ -1,0 +1,15 @@
+# Local secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated files and editor/OS noise
+*.log
+.DS_Store
+digest.md
+output/

@@ -1,0 +1,2 @@
+# ai-news-digest uses only the Python 3.11+ standard library.
+# There are no third-party packages to install.
